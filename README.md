@@ -5,9 +5,9 @@
 [![reward](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/imgans322-gif/bus-drove-past-stop/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
 
 A single sentence, spoken by the bus itself, excusing why it sailed right
-past your stop: it mistook your desperate wave for a TikTok dance it had
-already been dragged into once this week, and it is not becoming an
-unwilling background dancer again.
+past your stop: sorry, in its mirrors your frantic wave looked exactly
+like the TikTok dance three teenagers filmed at that stop yesterday, and
+it refuses to be an unwilling background dancer again.
 
 ## Run
 

@@ -10,9 +10,9 @@ a rider-side voice or a second sentence would sink the entry.
 import os
 
 TEXT = (
-    "In my defense, your frantic wave looked exactly like the TikTok dance "
-    "three teenagers filmed at that stop yesterday, and I refuse to be an "
-    "unwilling background dancer again."
+    "Sorry, in my mirrors your frantic wave looked exactly like the TikTok "
+    "dance three teenagers filmed at that stop yesterday, and I refuse to "
+    "be an unwilling background dancer again."
 )
 
 
